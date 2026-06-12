@@ -63,19 +63,23 @@ chmod +x bashcheck.sh
 
 ### Comparar dos archivos
 ```./bashcheck.sh -c archivo1.txt archivo2.txt```
+
 ```./bashcheck.sh -a md5 -c imagen.iso imagen_backup.iso```
 
 ### Hashear una carpeta completa
 ```./bashcheck.sh -d /ruta/carpeta```
+
 ```./bashcheck.sh -d /ruta/carpeta -r```
+
 ```./bashcheck.sh -d /ruta/carpeta -o reporte.sha256```
+
 ```./bashcheck.sh -a sha512 -d /evidencia -r -o evidencia.sha512```
 
 ### Verificar integridad de archivos
-# Paso 1 - generar hashes iniciales
+* Paso 1 - generar hashes iniciales
 ```./bashcheck.sh -d /evidencia -o hashes_iniciales.sha256```
 
-# Paso 2 - verificar en cualquier momento posterior
+* Paso 2 - verificar en cualquier momento posterior
 ```./bashcheck.sh -v hashes_iniciales.sha256```
 
 ---
@@ -83,22 +87,23 @@ chmod +x bashcheck.sh
 ## Caso forense
 
 BashCheck genera archivos de hashes en formato estándar compatible con
-herramientas forenses como sha256sum, Autopsy y FTK:
+otras herramientas:
 
 <hash>  <ruta/archivo>
 
-Este formato permite verificar la cadena de custodia de evidencia digital
-y detectar modificaciones no autorizadas en archivos.
+Este formato permite verificar la cadena de custodia tal y como esta y detectar modificaciones no autorizadas en archivos.
 
 ---
 
 ## Autor
 
 Isaac Muñoz | @rgkue
+
 https://rgkue.github.io/
 
 ---
 
 Espero te guste esta herramienta. Con amor, rgkue. 
+
 Happy Hacking! :D
 
